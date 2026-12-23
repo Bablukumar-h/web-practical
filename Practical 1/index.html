@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My Introduction</title>
+    <style>
+        :root { color-scheme: light dark; --bg: #f4f8fb; --text: #17263a; --accent: #0b63b0; }
+        @media (prefers-color-scheme: dark) {
+            :root { --bg: #111c2b; --text: #e6eef7; --accent: #7cc0ff; }
+        }
+        body {
+            font-family: Verdana, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 32px 20px;
+            line-height: 1.6;
+        }
+        h1, h2, a { color: var(--accent); }
+        h2 { border-bottom: 2px solid var(--accent); }
+        img { border-radius: 50%; object-fit: cover; }
+    </style>
+</head>
+<body>
+
+    <!-- Heading with your name -->
+    <h1>Bablu kumar</h1>
+
+    <!-- Put your picture in the same folder and name it Photo.jpeg -->
+    <img src="Photo.jpeg" alt="Photo of Your Name" width="180" height="180">
+
+    <h2>About Me</h2>
+    <p>Hello! I am a student who is learning web development. I enjoy building
+    simple websites and picking up new skills.</p>
+
+    <h2>Education</h2>
+    <ul>
+        <li>Your degree, your college (2024 to present)</li>
+        <li>Class 12, xyz School  (2024)</li>
+        <li>Class 10, st joseph school (2022)</li>
+    </ul>
+
+    <h2>Hobbies</h2>
+    <ul>
+        <li>Reading</li>
+        <li>Playing cricket</li>
+        <li>Listening to music</li>
+    </ul>
+
+    <h2>Connect With Me</h2>
+    <p>
+        <!-- Replace your-username with your real GitHub username -->
+        <a href="https://github.com/your-username" target="_blank" rel="noopener">My GitHub profile</a>
+    </p>
+
+</body>
+</html>

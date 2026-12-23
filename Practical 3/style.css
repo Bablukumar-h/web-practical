@@ -1,0 +1,71 @@
+/* Page background and body font */
+body {
+    margin: 0;
+    font-family: Verdana, sans-serif;
+    background-color: #eef4fb;
+    color: #17263a;
+    line-height: 1.6;
+}
+
+/* Different font for headings */
+h1, h2 {
+    font-family: Georgia, serif;
+}
+
+header {
+    background-color: #123c69;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+    border-bottom: 5px solid #f2b134;
+}
+
+/* Navigation links */
+nav a {
+    display: inline-block;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 8px 16px;
+    margin: 4px;
+    border: 1px solid #ffffff;
+    border-radius: 4px;
+}
+
+/* Hover effect (focus is for keyboard users) */
+nav a:hover,
+nav a:focus {
+    background-color: #f2b134;
+    border-color: #f2b134;
+    color: #123c69;
+}
+
+main {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Course boxes side by side, wrapping on small screens */
+.course-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.course {
+    flex: 1 1 180px;
+    background-color: #ffffff;
+    border: 2px solid #123c69;
+    border-radius: 8px;
+    padding: 30px 15px;
+    font-weight: bold;
+}
+
+footer {
+    background-color: #123c69;
+    color: #ffffff;
+    text-align: center;
+    padding: 10px;
+    margin-top: 30px;
+}
